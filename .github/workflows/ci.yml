@@ -24,7 +24,7 @@ jobs:
           cache: pip
 
       - name: Install dependencies
-        run: pip install -e ".[dev]"
+        run: pip install git+https://github.com/mainlayer/mainlayer-python.git && pip install -e ".[dev]"
 
       - name: Run tests
         env:
